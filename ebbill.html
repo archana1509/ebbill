@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electricity Bill Generator</title>
+    <link rel="stylesheet" href="/CSS/ebbill.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>⚡ Electricity Bill Generator</h1>
+
+    <div class="input-box">
+        <label>Enter Units Consumed</label>
+        <input type="number" id="units" placeholder="Enter Units">
+        <button onclick="calculateBill()">Generate Bill</button>
+    </div>
+
+    <div class="result" id="result" style="display:none;">
+        <h2>Bill Details</h2>
+
+        <table>
+            <tr>
+                <td>Units Consumed</td>
+                <td id="u"></td>
+            </tr>
+            <tr>
+                <td>Energy Charge</td>
+                <td id="energy"></td>
+            </tr>
+            <tr>
+                <td>Meter Charge</td>
+                <td id="meter"></td>
+            </tr>
+            <tr>
+                <td>Discount</td>
+                <td id="discount"></td>
+            </tr>
+            <tr>
+                <td>GST (18%)</td>
+                <td id="gst"></td>
+            </tr>
+            <tr class="total">
+                <td>Total Bill</td>
+                <td id="total"></td>
+            </tr>
+        </table>
+    </div>
+
+</div>
+
+<script src="/JS/ebbill.js"></script>
+</body>
+</html>
